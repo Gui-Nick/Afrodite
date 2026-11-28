@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afrodite — Tranças ao Domicílio em Luanda</title>
+    <meta name="description" content="Tranças que realçam a tua beleza no conforto da tua casa. Atendimento ao domicílio em Luanda com hora marcada e acabamento impecável.">
+
+    <!-- Google Fonts: Cormorant Garamond (Luxo/Editorial) & Plus Jakarta Sans (Leitura moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        espresso: {
+                            950: '#110A0C',
+                            900: '#1C1114',
+                            800: '#2A1A1F',
+                            700: '#3D262D',
+                        },
+                        gold: {
+                            100: '#FDF8E7',
+                            200: '#F3E5AB',
+                            300: '#E6CE7D',
+                            400: '#D4AF37',
+                            500: '#B89225',
+                            600: '#967418',
+                        },
+                        roseaccent: '#E8A598'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-dark: #110A0C;
+            --bg-card: #1C1114;
+            --gold-main: #D4AF37;
+            --gold-light: #F3E5AB;
+        }
+
+        body {
+            background-color: #110A0C;
+            color: #F8FAFC;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-editorial {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Texto Dourado Metálico */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #B89225 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Botão Dourado Luxo */
+        .btn-gold {
+            background: linear-gradient(135deg, #E6CE7D 0%, #D4AF37 55%, #B89225 100%);
+            color: #110A0C;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px -6px rgba(212, 175, 55, 0.45);
+            filter: brightness(1.05);
+        }
+
+        /* Vidro Escuro na Navbar */
+        .nav-glass {
+            background: rgba(17, 10, 12, 0.88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+        }
+
+        /* Cartões com brilho dourado sutil */
+        .card-luxury {
+            background: linear-gradient(180deg, rgba(28, 17, 20, 0.95) 0%, rgba(17, 10, 12, 0.98) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.18);
+            transition: all 0.35s ease;
+        }
+
+        .card-luxury:hover {
+            border-color: rgba(212, 175, 55, 0.55);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.75);
+        }
+
+        /* Animação Reveal ao Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #110A0C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3D262D;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-espresso-950">
+
+    <!-- =====================================================================
+         1. NAVEGAÇÃO SUPERIOR (NAVBAR)
+    ====================================================================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 nav-glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logótipo Afrodite (SVG Fiel à Coroa & Silhueta Trançada) -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-11 h-11 rounded-full bg-espresso-900 border border-gold-400/40 flex items-center justify-center p-1.5 shadow-inner group-hover:border-gold-400 transition-colors">
+                        <svg viewBox="0 0 100 100" class="w-full h-full text-gold-400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Arco externo dourado -->
+                            <path d="M52 10C73 12 88 30 87 52C86 71 73 86 55 90" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <!-- Coroa -->
+                            <path d="M31 27L27 16L37 22L44 12L51 22L61 16L57 27H31Z" fill="currentColor"/>
+                            <circle cx="27" cy="14.5" r="1.5" fill="currentColor"/>
+                            <circle cx="44" cy="10.5" r="1.5" fill="currentColor"/>
+                            <circle cx="61" cy="14.5" r="1.5" fill="currentColor"/>
+                            <!-- Perfil Feminino -->
+                            <path d="M47 31C53 31 58 35 59 41L62 47L59 50C59 54 58 58 55 60C52 62 48 63 45 66L42 75C34 70 27 61 27 49C27 38 36 31 47 31Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="2.2"/>
+                            <!-- Detalhe das Tranças na Cabeça -->
+                            <path d="M33 37C30 43 30 53 35 61" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+                            <path d="M39 34C36 42 36 53 41 63" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+                            <path d="M45 33C42 41 42 52 46 61" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-editorial font-bold text-2xl sm:text-3xl tracking-wide text-gold-gradient block leading-none">
+                            Afrodite
+                        </span>
+                        <span class="text-[10px] uppercase tracking-[0.22em] text-gold-200/80 block mt-0.5">
+                            Tranças ao Domicílio
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Links Desktop -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-300">
+                    <a href="#inicio" class="hover:text-gold-400 transition-colors">Início</a>
+                    <a href="#catalogo" class="hover:text-gold-400 transition-colors">Catálogo & Preços</a>
+                    <a href="#como-funciona" class="hover:text-gold-400 transition-colors">Como Funciona</a>
+                    <a href="#agendar" class="hover:text-gold-400 transition-colors">Agendar</a>
+                </nav>
+
+                <!-- Botão CTA Desktop & Trigger Mobile -->
+                <div class="flex items-center gap-3">
+                    <a href="#agendar" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-bold btn-gold">
+                        <span>Agendar Agora</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </a>
+
+                    <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-gold-200 hover:bg-espresso-800 focus:outline-none" aria-label="Abrir Menu">
+                        <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-espresso-900 border-b border-gold-400/20 px-4 pt-3 pb-6 space-y-2">
+            <a href="#inicio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-espresso-800 hover:text-gold-400">Início</a>
+            <a href="#catalogo" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-espresso-800 hover:text-gold-400">Catálogo & Preços</a>
+            <a href="#como-funciona" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-espresso-800 hover:text-gold-400">Como Funciona</a>
+            <a href="#agendar" class="mobile-nav-link block text-center mt-3 px-5 py-3.5 rounded-full text-base font-bold btn-gold">
+                Agendar ao Domicílio
+            </a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. HERO SECTION
+    ====================================================================== -->
+    <section id="inicio" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <!-- Luzes Ambiente de Fundo -->
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[650px] h-[420px] bg-rose-900/20 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-gold-400/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Esquerda: Texto Principal -->
+                <div class="lg:col-span-7 text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-espresso-900 border border-gold-400/35 text-gold-200 text-xs font-semibold tracking-wider uppercase mb-6">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+                        Atendimento Exclusivo ao Domicílio • Luanda
+                    </div>
+
+                    <h1 class="font-editorial font-bold text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.08] mb-5">
+                        Tranças que realçam a tua beleza — <span class="italic text-gold-gradient">no conforto da tua casa.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-stone-300 leading-relaxed max-w-2xl mb-8">
+                        Mais que tranças, é autoestima. Escolhe o teu estilo favorito no nosso catálogo, marca o dia e a hora, e recebe um atendimento profissional sem sair de casa.
+                    </p>
+
+                    <!-- Botões CTA -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
+                        <a href="#agendar" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full text-base font-bold btn-gold">
+                            <span>Agendar Agora</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                        <a href="#catalogo" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-semibold text-gold-200 bg-espresso-900/90 border border-gold-400/30 hover:border-gold-400 hover:bg-espresso-800 transition-all">
+                            Ver Estilos & Preços
+                        </a>
+                    </div>
+
+                    <!-- 4 Selos de Confiança (Inspirados no Cartaz Afrodite) -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-gold-400/15">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-espresso-900 border border-gold-400/30 flex items-center justify-center text-gold-400 shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                            </div>
+                            <span class="text-xs font-medium text-stone-200 leading-tight">Atendimento ao Domicílio</span>
+                        </div>
+
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-espresso-900 border border-gold-400/30 flex items-center justify-center text-gold-400 shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                            </div>
+                            <span class="text-xs font-medium text-stone-200 leading-tight">Acabamento Impecável</span>
+                        </div>
+
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-espresso-900 border border-gold-400/30 flex items-center justify-center text-gold-400 shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <span class="text-xs font-medium text-stone-200 leading-tight">Hora Marcada Pontual</span>
+                        </div>
+
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-espresso-900 border border-gold-400/30 flex items-center justify-center text-gold-400 shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <span class="text-xs font-medium text-stone-200 leading-tight">Fios de Alta Qualidade</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Direita: Cartão Editorial de Destaque -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Moldura Dourada Decorativa -->
+                        <div class="absolute -inset-3 rounded-[2rem] border border-gold-400/25 pointer-events-none"></div>
+                        
+                        <div class="relative rounded-3xl overflow-hidden bg-espresso-900 border border-gold-400/40 shadow-2xl">
+                            <div class="aspect-[4/5] w-full relative overflow-hidden bg-espresso-800">
+                                <img src="e9804830.jpeg" alt="Box Braids Caramelo com Pontas Cacheadas - Afrodite"
+                                     onerror="handleImageFallback(this, 'Box Braids Caramelo')"
+                                     class="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105">
+                                
+                                <!-- Gradiente Inferior -->
+                                <div class="absolute inset-0 bg-gradient-to-t from-espresso-950 via-espresso-950/30 to-transparent"></div>
+                                
+                                <!-- Badge Superior -->
+                                <div class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-espresso-950/85 backdrop-blur-md border border-gold-400/40 text-gold-200 text-xs font-semibold">
+                                    ★ Destaque da Semana
+                                </div>
+
+                                <!-- Info Sobreposta -->
+                                <div class="absolute bottom-5 left-5 right-5">
+                                    <p class="font-editorial italic text-roseaccent text-lg leading-none mb-1">Mais que tranças, é autoestima!</p>
+                                    <h2 class="font-editorial font-bold text-2xl text-white mb-2">Box Braids Caramelo & Cachos</h2>
+                                    <div class="flex items-center justify-between pt-3 border-t border-white/15">
+                                        <div>
+                                            <span class="text-[11px] uppercase tracking-wider text-stone-400 block">A partir de</span>
+                                            <span class="font-bold text-lg text-gold-400">18.000 Kz</span>
+                                        </div>
+                                        <button type="button" onclick="quickBookBraid(1)" class="px-4 py-2 rounded-full text-xs font-bold btn-gold">
+                                            Reservar Estilo
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. CATÁLOGO DE TRANÇAS & PREÇOS
+    ====================================================================== -->
+    <section id="catalogo" class="py-20 lg:py-28 bg-espresso-900/60 border-y border-gold-400/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Cabeçalho + Filtros -->
+            <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400 block mb-2">
+                        Todos os Tipos de Tranças
+                    </span>
+                    <h2 class="font-editorial font-bold text-3xl sm:text-4xl lg:text-5xl text-white">
+                        Catálogo de Estilos & Preços
+                    </h2>
+                </div>
+
+                <!-- Botões de Filtro por Categoria -->
+                <div class="flex flex-wrap gap-2" id="category-filters">
+                    <button type="button" data-filter="todas" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold btn-gold">
+                        Todas (5)
+                    </button>
+                    <button type="button" data-filter="Box Braids" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso-950 text-stone-300 border border-gold-400/25 hover:border-gold-400 transition-all">
+                        Box Braids
+                    </button>
+                    <button type="button" data-filter="Boho & Goddess" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso-950 text-stone-300 border border-gold-400/25 hover:border-gold-400 transition-all">
+                        Boho & Goddess
+                    </button>
+                    <button type="button" data-filter="Twists" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso-950 text-stone-300 border border-gold-400/25 hover:border-gold-400 transition-all">
+                        Twists
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grelha de Cartões de Tranças (Renderizada via JS) -->
+            <div id="catalog-grid" class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Preenchido dinamicamente pelo script -->
+            </div>
+
+            <!-- Nota informativa sobre valores -->
+            <div class="reveal mt-10 p-5 rounded-2xl bg-espresso-950/90 border border-gold-400/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm text-stone-300">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-full bg-gold-400/15 text-gold-400 flex items-center justify-center font-bold shrink-0">ℹ</span>
+                    <p>Os valores base referem-se à mão-de-obra ao domicílio (comprimento médio). Podes escolher o comprimento e incluir extensões no formulário abaixo.</p>
+                </div>
+                <a href="#agendar" class="text-gold-400 font-bold hover:underline shrink-0">Pedir orçamento personalizado →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. COMO FUNCIONA O ATENDIMENTO AO DOMICÍLIO
+    ====================================================================== -->
+    <section id="como-funciona" class="py-20 lg:py-28 bg-espresso-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="reveal text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400 block mb-2">
+                    Simples, Rápido & Cómodo
+                </span>
+                <h2 class="font-editorial font-bold text-3xl sm:text-4xl lg:text-5xl text-white mb-4">
+                    Como funciona o atendimento
+                </h2>
+                <p class="text-stone-400 text-sm sm:text-base">
+                    Sem filas no salão nem deslocações no trânsito de Luanda. Em 3 passos tens o teu horário garantido.
+                </p>
+            </div>
+
+            <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Passo 1 -->
+                <div class="card-luxury rounded-3xl p-8 relative">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-400/15 border border-gold-400/40 text-gold-400 font-editorial font-bold text-2xl flex items-center justify-center mb-6">
+                        1
+                    </div>
+                    <h3 class="font-editorial font-bold text-2xl text-white mb-3">Escolhe o teu estilo</h3>
+                    <p class="text-sm text-stone-300 leading-relaxed">
+                        Explora o catálogo da Afrodite, vê os detalhes de acabamento, duração média e escolhe a trança que mais combina contigo.
+                    </p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="card-luxury rounded-3xl p-8 relative">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-400/15 border border-gold-400/40 text-gold-400 font-editorial font-bold text-2xl flex items-center justify-center mb-6">
+                        2
+                    </div>
+                    <h3 class="font-editorial font-bold text-2xl text-white mb-3">Marca data, hora e bairro</h3>
+                    <p class="text-sm text-stone-300 leading-relaxed">
+                        Preenche os dados no formulário abaixo indicando o teu bairro em Luanda e envia o resumo directamente para o nosso WhatsApp.
+                    </p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="card-luxury rounded-3xl p-8 relative">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-400/15 border border-gold-400/40 text-gold-400 font-editorial font-bold text-2xl flex items-center justify-center mb-6">
+                        3
+                    </div>
+                    <h3 class="font-editorial font-bold text-2xl text-white mb-3">Recebe a Afrodite em casa</h3>
+                    <p class="text-sm text-stone-300 leading-relaxed">
+                        Confirmamos a tua reserva na hora e vamos até à tua casa no horário combinado com todo o material necessário para um resultado impecável.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. SECÇÃO DE AGENDAMENTO DIRECTO NO WHATSAPP
+    ====================================================================== -->
+    <section id="agendar" class="py-20 lg:py-28 bg-espresso-900/70 border-t border-gold-400/15 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Esquerda: Resumo Dinâmico da Reserva -->
+                <div class="lg:col-span-5 reveal">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400 block mb-2">
+                        Reserva Online
+                    </span>
+                    <h2 class="font-editorial font-bold text-3xl sm:text-4xl lg:text-5xl text-white mb-4">
+                        Agendamento ao Domicílio
+                    </h2>
+                    <p class="text-stone-300 text-sm sm:text-base leading-relaxed mb-8">
+                        Preenche os detalhes do teu atendimento. Ao clicar em confirmar, abrirá o WhatsApp da <strong>Afrodite (943 814 402)</strong> com tudo organizado.
+                    </p>
+
+                    <!-- Cartão de Resumo em Tempo Real -->
+                    <div class="rounded-3xl bg-espresso-950 border border-gold-400/35 p-6 sm:p-7 shadow-xl space-y-5">
+                        <div class="flex items-center justify-between border-b border-gold-400/15 pb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-gold-300">Resumo Estimado</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-[11px] font-semibold">
+                                ● Disponível em Luanda
+                            </span>
+                        </div>
+
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between gap-4">
+                                <span class="text-stone-400">Estilo escolhido:</span>
+                                <span id="summary-style" class="font-semibold text-white text-right">Box Braids Caramelo</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-stone-400">Comprimento:</span>
+                                <span id="summary-length" class="font-semibold text-stone-200">Médio (Ombros/Meio das costas)</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-stone-400">Extensões / Cabelo:</span>
+                                <span id="summary-hair" class="font-semibold text-stone-200">Já tenho as extensões</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-stone-400">Duração aproximada:</span>
+                                <span id="summary-duration" class="font-semibold text-gold-200">4h30</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gold-400/20 flex items-baseline justify-between">
+                            <div>
+                                <span class="text-xs text-stone-400 block">Valor Estimado</span>
+                                <span class="text-[11px] text-stone-500">*Taxa de deslocação conforme o bairro</span>
+                            </div>
+                            <span id="summary-total" class="font-editorial font-bold text-3xl text-gold-400">18.000 Kz</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Direita: Formulário de Agendamento -->
+                <div class="lg:col-span-7 reveal">
+                    <form id="booking-form" class="card-luxury rounded-3xl p-6 sm:p-10 space-y-5" novalidate>
+                        
+                        <!-- Linha 1: Nome & WhatsApp da Cliente -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">O teu Nome *</label>
+                                <input type="text" id="client-name" required placeholder="Ex: Carla Manuel"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm placeholder-stone-500 focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                            <div>
+                                <label for="client-phone" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Teu Telemóvel / WhatsApp *</label>
+                                <input type="tel" id="client-phone" required placeholder="Ex: 923 000 000"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm placeholder-stone-500 focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                        </div>
+
+                        <!-- Linha 2: Escolha da Trança -->
+                        <div>
+                            <label for="braid-select" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Escolhe o Estilo de Trança *</label>
+                            <select id="braid-select"
+                                class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                                <!-- Opções preenchidas via JS -->
+                            </select>
+                        </div>
+
+                        <!-- Linha 3: Comprimento & Extensões -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="braid-length" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Comprimento Desejado</label>
+                                <select id="braid-length"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                                    <option value="0" data-label="Médio (Meio das costas)">Médio — Preço Base</option>
+                                    <option value="3000" data-label="Cintura (+3.000 Kz)">Cintura (+3.000 Kz)</option>
+                                    <option value="6000" data-label="Longo / Quadril (+6.000 Kz)">Longo / Quadril (+6.000 Kz)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="hair-option" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Extensões / Pacotes</label>
+                                <select id="hair-option"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                                    <option value="Já tenho as extensões">Já tenho as extensões em casa</option>
+                                    <option value="Quero que a Afrodite leve as extensões">Quero incluir extensões (a combinar cor)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Linha 4: Data & Hora -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="booking-date" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Data Preferida *</label>
+                                <input type="date" id="booking-date" required
+                                    class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                            <div>
+                                <label for="booking-time" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Horário Preferido *</label>
+                                <select id="booking-time"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                                    <option value="08:00 (Manhã cedo)">08:00 — Manhã cedo</option>
+                                    <option value="09:30 (Manhã)">09:30 — Manhã</option>
+                                    <option value="11:00 (Final da manhã)">11:00 — Final da manhã</option>
+                                    <option value="13:30 (Início da tarde)">13:30 — Início da tarde</option>
+                                    <option value="15:00 (Tarde)">15:00 — Tarde</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Linha 5: Bairro & Referência em Luanda -->
+                        <div>
+                            <label for="client-address" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Bairro e Ponto de Referência em Luanda *</label>
+                            <input type="text" id="client-address" required placeholder="Ex: Nova Vida, Rua 45, próximo ao Supermercado..."
+                                class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm placeholder-stone-500 focus:outline-none focus:border-gold-400 transition-colors">
+                        </div>
+
+                        <!-- Linha 6: Observações -->
+                        <div>
+                            <label for="client-notes" class="block text-xs font-bold uppercase tracking-wider text-gold-200 mb-2">Cor desejada ou Observações (Opcional)</label>
+                            <textarea id="client-notes" rows="2" placeholder="Ex: Gostaria da cor castanho mel (cor 27/30)..."
+                                class="w-full px-4 py-3.5 rounded-xl bg-espresso-950 border border-gold-400/25 text-white text-sm placeholder-stone-500 focus:outline-none focus:border-gold-400 transition-colors"></textarea>
+                        </div>
+
+                        <!-- Alerta de Validação -->
+                        <div id="booking-error" class="hidden p-3.5 rounded-xl bg-rose-950/90 border border-rose-500/50 text-rose-200 text-xs font-medium">
+                            Por favor, preenche o teu nome, telemóvel, data e bairro em Luanda para enviarmos o agendamento.
+                        </div>
+
+                        <!-- Botão de Submissão -->
+                        <button type="submit" class="w-full py-4 px-8 rounded-full font-bold text-base btn-gold flex items-center justify-center gap-3 shadow-lg">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                            <span>Confirmar Agendamento no WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. MODAL DE DETALHES DA TRANÇA (COM IMAGENS SECUNDÁRIAS)
+    ====================================================================== -->
+    <div id="braid-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-espresso-900 border border-gold-400/40 rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative">
+            <!-- Botão Fechar -->
+            <button type="button" onclick="closeBraidModal()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-espresso-950/90 border border-gold-400/30 text-gold-200 hover:text-white flex items-center justify-center">
+                ✕
+            </button>
+
+            <div id="modal-content" class="p-6 sm:p-8">
+                <!-- Preenchido via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         7. BOTÃO FLUTUANTE WHATSAPP & FOOTER (COM CRÉDITO CREATIVUSS)
+    ====================================================================== -->
+    <a href="https://wa.me/244943814402?text=Ol%C3%A1%20Afrodite!%20Gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20tran%C3%A7as%20ao%20domic%C3%ADlio."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Falar no WhatsApp com Afrodite"
+       class="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-2xl shadow-emerald-950/80 transition-transform hover:scale-105">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span class="hidden sm:inline">943 814 402</span>
+    </a>
+
+    <footer class="bg-espresso-950 border-t border-gold-400/15 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
+                <div class="text-center md:text-left">
+                    <span class="font-editorial font-bold text-3xl text-gold-gradient">Afrodite</span>
+                    <p class="text-xs text-stone-400 mt-1">Tranças ao Domicílio • Luanda, Angola • WhatsApp: +244 943 814 402</p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 text-xs sm:text-sm text-stone-300">
+                    <a href="#inicio" class="hover:text-gold-400 transition-colors">Início</a>
+                    <a href="#catalogo" class="hover:text-gold-400 transition-colors">Catálogo</a>
+                    <a href="#como-funciona" class="hover:text-gold-400 transition-colors">Como Funciona</a>
+                    <a href="#agendar" class="hover:text-gold-400 transition-colors">Agendar</a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+                <p>© 2026 Afrodite Tranças. Todos os direitos reservados.</p>
+                
+                <!-- Crédito Oficial da Agência Creativuss -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-espresso-900 border border-gold-400/20 text-stone-300">
+                    <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                    <span>Desenvolvido por <strong class="text-white font-semibold">Creativuss</strong></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         JAVASCRIPT — DADOS EDITÁVEIS & INTERACTIVIDADE
+    ====================================================================== -->
+    <script>
+        /**
+         * ===================================================================
+         * ÁREA DE EDIÇÃO RÁPIDA (GUILHERME / AFRODITE)
+         * Altera aqui os nomes das tranças, preços (em Kz), durações ou fotos.
+         * Todo o site e o formulário de WhatsApp actualizam automaticamente!
+         * ===================================================================
+         */
+        const WHATSAPP_AFRODITE = "244943814402";
+
+        const CATALOGO_TRANCAS = [
+            {
+                id: 1,
+                nome: "Box Braids Caramelo com Pontas Cacheadas",
+                categoria: "Box Braids",
+                preco: 18000,
+                duracao: "4h30",
+                imagemPrincipal: "1.jpg",
+                imagensSecundarias: ["475dfa08.jpeg"],
+                destaque: "Mais Pedida",
+                descricao: "Divisões quadradas limpas e simétricas com acabamento leve e pontas cacheadas soltas para um visual moderno e elegante.",
+                cuidados: "Usar touca de cetim ao dormir e aplicar mousse hidratante nos cachos a cada 3 dias."
+            },
+            {
+                id: 2,
+                nome: "Boho Knotless Braids Pretas",
+                categoria: "Boho & Goddess",
+                preco: 22000,
+                duracao: "5h00",
+                imagemPrincipal: "2.jpg",
+                imagensSecundarias: ["5533d1f7.jpeg"],
+                destaque: "Sem Tensão na Raiz",
+                descricao: "Tranças sem nó na raiz (knotless) que garantem máximo conforto desde o primeiro dia, com fios cacheados orgânicos entrelaçados.",
+                cuidados: "Evitar excesso de cremes pesados; hidratar apenas o couro cabeludo com óleo leve."
+            },
+            {
+                id: 3,
+                nome: "Boho Braids Mel & Castanho",
+                categoria: "Boho & Goddess",
+                preco: 25000,
+                duracao: "5h30",
+                imagemPrincipal: "3.jpg",
+                imagensSecundarias: ["e9804830.jpeg"],
+                destaque: "Efeito Iluminado",
+                descricao: "Mistura sofisticada de tons castanho escuro e mel dourado com mechas cacheadas leves que trazem movimento e brilho natural.",
+                cuidados: "Desembaraçar suavemente os cachos soltos com os dedos e leave-in diluído em água."
+            },
+            {
+                id: 4,
+                nome: "Twist Senegalese Borgonha",
+                categoria: "Twists",
+                preco: 20000,
+                duracao: "4h00",
+                imagemPrincipal: "4.jpg",
+                imagensSecundarias: [],
+                destaque: "Rápida Execução",
+                descricao: "Torcidos uniformes e sedosos em tom borgonha vibrante com acabamento impecável na raiz e caimento leve.",
+                cuidados: "Manter protegidas com lenço ou touca de cetim à noite para preservar o brilho."
+            },
+            {
+                id: 5,
+                nome: "Goddess Braids Cacheadas Volumosas",
+                categoria: "Boho & Goddess",
+                preco: 24000,
+                duracao: "5h00",
+                imagemPrincipal: "5.jpg",
+                imagensSecundarias: ["475dfa08.jpeg"],
+                destaque: "Volume & Glamour",
+                descricao: "Tranças finas combinadas com bastante volume cacheado ao longo de todo o comprimento para um efeito cheio e marcante.",
+                cuidados: "Aplicar spray hidratante leve pela manhã para revitalizar os cachos."
+            }
+        ];
+
+        // Formatar número para Kwanzas (ex: 18000 -> "18.000 Kz")
+        function formatKz(valor) {
+            return valor.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " Kz";
+        }
+
+        // Fallback elegante caso a imagem local ainda não esteja na pasta img/
+        function handleImageFallback(imgElement, labelText) {
+            imgElement.onerror = null;
+            const svgFallback = `
+                <svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+                    <defs>
+                        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#2A1A1F"/>
+                            <stop offset="100%" stop-color="#110A0C"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="600" height="750" fill="url(#bg)"/>
+                    <circle cx="300" cy="310" r="95" fill="none" stroke="#D4AF37" stroke-width="2" stroke-opacity="0.45"/>
+                    <text x="300" y="318" font-family="Georgia, serif" font-size="34" fill="#D4AF37" text-anchor="middle" font-weight="bold">Afrodite</text>
+                    <text x="300" y="455" font-family="sans-serif" font-size="18" fill="#F3E5AB" text-anchor="middle" font-weight="bold">${labelText}</text>
+                    <text x="300" y="485" font-family="sans-serif" font-size="13" fill="#A8A29E" text-anchor="middle">Coloca a foto em: ${imgElement.getAttribute('src')}</text>
+                </svg>
+            `;
+            imgElement.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgFallback);
+        }
+
+        // Renderizar Cartões do Catálogo
+        function renderCatalog(filterCategory = 'todas') {
+            const grid = document.getElementById('catalog-grid');
+            const filtered = filterCategory === 'todas'
+                ? CATALOGO_TRANCAS
+                : CATALOGO_TRANCAS.filter(item => item.categoria === filterCategory);
+
+            grid.innerHTML = filtered.map(tranca => `
+                <article class="card-luxury rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <!-- Imagem da Trança -->
+                        <div class="relative aspect-[4/5] bg-espresso-800 overflow-hidden">
+                            <img src="${tranca.imagemPrincipal}" alt="${tranca.nome}"
+                                 onerror="handleImageFallback(this, '${tranca.nome.replace(/'/g, "")}')"
+                                 class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105">
+                            
+                            <div class="absolute inset-0 bg-gradient-to-t from-espresso-950 via-transparent to-black/20"></div>
+
+                            <!-- Categoria & Destaque -->
+                            <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full bg-espresso-950/85 backdrop-blur-md border border-gold-400/35 text-gold-200 text-[11px] font-semibold">
+                                    ${tranca.categoria}
+                                </span>
+                                ${tranca.destaque ? `
+                                    <span class="px-3 py-1 rounded-full bg-gold-400 text-espresso-950 text-[11px] font-bold">
+                                        ${tranca.destaque}
+                                    </span>
+                                ` : ''}
+                            </div>
+
+                            <!-- Duração no Canto Inferior -->
+                            <div class="absolute bottom-3 left-3.5 flex items-center gap-1.5 text-xs text-stone-200 bg-espresso-950/80 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10">
+                                <span>⏱ Duração média: <strong>${tranca.duracao}</strong></span>
+                            </div>
+                        </div>
+
+                        <!-- Conteúdo do Cartão -->
+                        <div class="p-6">
+                            <h3 class="font-editorial font-bold text-2xl text-white mb-2 leading-snug group-hover:text-gold-300 transition-colors">
+                                ${tranca.nome}
+                            </h3>
+                            <p class="text-xs sm:text-sm text-stone-400 leading-relaxed line-clamp-2">
+                                ${tranca.descricao}
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Rodapé do Cartão: Preço & Acções -->
+                    <div class="px-6 pb-6 pt-3 border-t border-gold-400/10 flex items-center justify-between gap-3">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-stone-400 block">Preço Base</span>
+                            <span class="font-editorial font-bold text-2xl text-gold-400">${formatKz(tranca.preco)}</span>
+                        </div>
+
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="openBraidModal(${tranca.id})"
+                                class="px-3.5 py-2.5 rounded-full text-xs font-semibold text-gold-200 bg-espresso-950 border border-gold-400/30 hover:border-gold-400 transition-colors">
+                                Ver Detalhes
+                            </button>
+                            <button type="button" onclick="quickBookBraid(${tranca.id})"
+                                class="px-4 py-2.5 rounded-full text-xs font-bold btn-gold">
+                                Agendar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // Filtros de Categoria
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('btn-gold', 'active');
+                    b.classList.add('bg-espresso-950', 'text-stone-300', 'border', 'border-gold-400/25');
+                });
+                btn.classList.remove('bg-espresso-950', 'text-stone-300', 'border', 'border-gold-400/25');
+                btn.classList.add('btn-gold', 'active');
+                renderCatalog(btn.getAttribute('data-filter'));
+            });
+        });
+
+        // Modal de Detalhes (incluindo fotos secundárias 2i, 2ii, 5i)
+        function openBraidModal(id) {
+            const tranca = CATALOGO_TRANCAS.find(t => t.id === id);
+            if (!tranca) return;
+
+            const allPhotos = [tranca.imagemPrincipal, ...tranca.imagensSecundarias];
+            const thumbsHtml = allPhotos.length > 1 ? `
+                <div class="flex gap-2.5 mt-3">
+                    ${allPhotos.map((src, index) => `
+                        <button type="button" onclick="changeModalMainImage('${src}')" class="w-16 h-20 rounded-xl overflow-hidden border-2 border-gold-400/40 hover:border-gold-400 focus:outline-none">
+                            <img src="${src}" alt="Ângulo ${index + 1}" onerror="handleImageFallback(this, 'Ângulo ${index + 1}')" class="w-full h-full object-cover">
+                        </button>
+                    `).join('')}
+                </div>
+            ` : '';
+
+            document.getElementById('modal-content').innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                    <div class="md:col-span-5">
+                        <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-espresso-950 border border-gold-400/30">
+                            <img id="modal-main-img" src="${tranca.imagemPrincipal}" alt="${tranca.nome}"
+                                 onerror="handleImageFallback(this, '${tranca.nome.replace(/'/g, "")}')"
+                                 class="w-full h-full object-cover object-top">
+                        </div>
+                        ${thumbsHtml}
+                    </div>
+
+                    <div class="md:col-span-7 space-y-4">
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-400/15 border border-gold-400/30 text-gold-300 text-xs font-bold">
+                            ${tranca.categoria} • Duração: ${tranca.duracao}
+                        </span>
+                        <h3 class="font-editorial font-bold text-3xl text-white leading-tight">${tranca.nome}</h3>
+                        <p class="font-editorial font-bold text-3xl text-gold-400">${formatKz(tranca.preco)}</p>
+                        
+                        <p class="text-sm text-stone-300 leading-relaxed">${tranca.descricao}</p>
+
+                        <div class="p-4 rounded-2xl bg-espresso-950 border border-gold-400/20 space-y-2">
+                            <p class="text-xs font-bold uppercase tracking-wider text-gold-300">✨ Dicas de Manutenção</p>
+                            <p class="text-xs text-stone-300 leading-relaxed">${tranca.cuidados}</p>
+                        </div>
+
+                        <div class="pt-3 flex flex-col sm:flex-row gap-3">
+                            <button type="button" onclick="closeBraidModal(); quickBookBraid(${tranca.id});" class="flex-1 py-3.5 px-6 rounded-full font-bold text-sm btn-gold text-center">
+                                Agendar Esta Trança
+                            </button>
+                            <button type="button" onclick="closeBraidModal()" class="py-3.5 px-6 rounded-full font-semibold text-sm text-stone-300 bg-espresso-950 border border-white/15 hover:text-white">
+                                Fechar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById('braid-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function changeModalMainImage(src) {
+            const img = document.getElementById('modal-main-img');
+            if (img) img.src = src;
+        }
+
+        function closeBraidModal() {
+            const modal = document.getElementById('braid-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Preencher Select de Tranças no Formulário & Actualizar Resumo ao Vivo
+        const braidSelect = document.getElementById('braid-select');
+        const lengthSelect = document.getElementById('braid-length');
+        const hairSelect = document.getElementById('hair-option');
+
+        function populateBraidSelect() {
+            braidSelect.innerHTML = CATALOGO_TRANCAS.map(t => `
+                <option value="${t.id}">${t.nome} — ${formatKz(t.preco)} (${t.duracao})</option>
+            `).join('');
+        }
+
+        function updateBookingSummary() {
+            const selectedId = parseInt(braidSelect.value, 10);
+            const tranca = CATALOGO_TRANCAS.find(t => t.id === selectedId) || CATALOGO_TRANCAS[0];
+            const extraLengthCost = parseInt(lengthSelect.value, 10) || 0;
+            const lengthLabel = lengthSelect.options[lengthSelect.selectedIndex].getAttribute('data-label');
+
+            document.getElementById('summary-style').textContent = tranca.nome;
+            document.getElementById('summary-length').textContent = lengthLabel;
+            document.getElementById('summary-hair').textContent = hairSelect.value;
+            document.getElementById('summary-duration').textContent = tranca.duracao;
+            document.getElementById('summary-total').textContent = formatKz(tranca.preco + extraLengthCost);
+        }
+
+        function quickBookBraid(id) {
+            braidSelect.value = id;
+            updateBookingSummary();
+            document.getElementById('agendar').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => document.getElementById('client-name').focus(), 600);
+        }
+
+        braidSelect.addEventListener('change', updateBookingSummary);
+        lengthSelect.addEventListener('change', updateBookingSummary);
+        hairSelect.addEventListener('change', updateBookingSummary);
+
+        // Definir data mínima no calendário para hoje
+        const dateInput = document.getElementById('booking-date');
+        const todayStr = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', todayStr);
+        dateInput.value = todayStr;
+
+        // Submissão do Agendamento para o WhatsApp da Afrodite (943814402)
+        document.getElementById('booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('client-name').value.trim();
+            const phone = document.getElementById('client-phone').value.trim();
+            const dateVal = document.getElementById('booking-date').value;
+            const timeVal = document.getElementById('booking-time').value;
+            const address = document.getElementById('client-address').value.trim();
+            const notes = document.getElementById('client-notes').value.trim();
+            const errorBox = document.getElementById('booking-error');
+
+            if (!name || !phone || !dateVal || !address) {
+                errorBox.classList.remove('hidden');
+                return;
+            }
+            errorBox.classList.add('hidden');
+
+            const selectedId = parseInt(braidSelect.value, 10);
+            const tranca = CATALOGO_TRANCAS.find(t => t.id === selectedId) || CATALOGO_TRANCAS[0];
+            const extraLengthCost = parseInt(lengthSelect.value, 10) || 0;
+            const lengthLabel = lengthSelect.options[lengthSelect.selectedIndex].getAttribute('data-label');
+            const totalFormatted = formatKz(tranca.preco + extraLengthCost);
+
+            // Formatar data para DD/MM/AAAA
+            const [year, month, day] = dateVal.split('-');
+            const formattedDate = `${day}/${month}/${year}`;
+
+            const whatsappMessage =
+                `👑 *NOVO AGENDAMENTO — AFRODITE TRANÇAS* 👑\n\n` +
+                `👤 *Cliente:* ${name}\n` +
+                `📱 *Contacto:* ${phone}\n` +
+                `✨ *Trança Escolhida:* ${tranca.nome}\n` +
+                `📏 *Comprimento:* ${lengthLabel}\n` +
+                `💇🏾‍♀️ *Extensões:* ${hairSelect.value}\n` +
+                `📅 *Data:* ${formattedDate}\n` +
+                `⏰ *Horário:* ${timeVal}\n` +
+                `📍 *Bairro / Morada:* ${address}\n` +
+                `💰 *Valor Estimado:* ${totalFormatted} (Duração: ${tranca.duracao})\n` +
+                (notes ? `📝 *Observações:* ${notes}\n` : '') +
+                `\nAguardo confirmação da disponibilidade. Obrigada!`;
+
+            const whatsappUrl = `https://wa.me/${WHATSAPP_AFRODITE}?text=${encodeURIComponent(whatsappMessage)}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        // Menu Mobile Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            document.getElementById('icon-open').classList.toggle('hidden');
+            document.getElementById('icon-close').classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                document.getElementById('icon-open').classList.remove('hidden');
+                document.getElementById('icon-close').classList.add('hidden');
+            });
+        });
+
+        // Animações Reveal ao Scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Inicialização
+        populateBraidSelect();
+        renderCatalog('todas');
+        updateBookingSummary();
+    </script>
+</body>
+</html>
